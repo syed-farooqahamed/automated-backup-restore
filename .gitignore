@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Backup archives
+backups/
+
+# Logs
+*.log
+cron.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
